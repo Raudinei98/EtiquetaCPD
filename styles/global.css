@@ -11,7 +11,7 @@
 }
 
 body {
-    background-color: #0d9947;
+    background-image: linear-gradient(to top, #0ba360 0%, #3cba92 100%);
 }
 
 @media print {
