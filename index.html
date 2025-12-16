@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Etiquetas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/index.css">
+</head>
+
+<body>
+    <div id="app">
+        <h1>Gerador de Etiquetas</h1>
+        <h3>Imprima etiquetas para as filias</h3>
+        <div class="wrapperForm">
+
+            <form action="">
+                <label for="filial">Filial</label>
+                <select name="filial" id="filial">
+                    <option value="matriz">Matriz</option>
+                    <option value="stella">Stella M</option>
+                    <option value="piata">Piatã</option>
+                    <option value="Litoral">Litoral Norte</option>
+                    <option value="Lapa">Lapa</option>
+                    <option value="piata">Piatã</option>
+                    <option value="piata">Piatã</option>
+                </select>
+
+                <label for="equipamento">Equipamento</label>
+                <input type="text" name="equipamento" id="equipamento">
+
+                <label for="setor">Setor</label>
+                <input type="text" name="setor" id="setor">
+
+                <label for="data">Data</label>
+                <input type="date" name="data" id="data">
+
+            </form>
+
+        </div>
+        <hr>
+        <p>Preview Etiqueta</p>
+        <div class="labelWrapper">
+            <div class="labelCPD">
+                <p id="p-filial">Nome da Filial</p>
+                <p id="p-setor">Nome do Setor</p>
+                <p id="p-equipamento">Equipamento</p>
+                <p id="p-data">00/00/00</p>
+            </div>
+        </div>
+        <button>Imprimir</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

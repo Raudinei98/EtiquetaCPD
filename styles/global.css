@@ -1,0 +1,31 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+body {
+    background-color: #0d9947;
+}
+
+@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    .labelWrapper, .labelWrapper * {
+        visibility: visible;
+    }
+
+    .labelWrapper {
+        position: absolute;
+        left: 0;
+        top: 0;
+    }
+}

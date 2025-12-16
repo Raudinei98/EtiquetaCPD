@@ -1,0 +1,29 @@
+.labelCPD {
+    border: solid 1px black;
+    height: 10cm;
+    width: 12cm;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#p-filial {
+    font-size: 3rem;
+    padding: 10px 0;
+}
+
+#p-setor {
+    font-size: 2rem;
+
+
+}
+
+#p-equipamento{
+    font-size: 3rem;
+    padding-top: 50px;
+}
+
+#p-data{
+    padding-top: 100px;
+}
