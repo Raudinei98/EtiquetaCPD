@@ -45,7 +45,7 @@ form.format {
 
     text-align: center;
 
-    border: 1.75px solid #1ca053;
+    border: 1.75px solid #57cf89;
     border-radius: 16px;
     cursor: pointer;
 
@@ -53,7 +53,7 @@ form.format {
 }
 
 .modelOpt:hover {
-    background-color: #d5f5e2;
+    background-color: #57a074;
 }
 
 /* ===== ESCONDE RADIO NATIVO ===== */
@@ -75,14 +75,14 @@ form.format {
 
 /* ===== CHECKED ===== */
 .modelOpt input[type="radio"]:checked + .custom-radio {
-    border-color: #4CAF50;
+    border-color: #0ea814;
 }
 
 .modelOpt input[type="radio"]:checked + .custom-radio::after {
     content: "";
     width: 10px;
     height: 10px;
-    background-color: #4CAF50;
+    background-color: #038103;
     border-radius: 50%;
     position: absolute;
     top: 50%;
@@ -92,8 +92,10 @@ form.format {
 
 /* ===== CARD ATIVO ===== */
 .modelOpt:has(input:checked) {
-    background-color: #d5f5e2;
+    background-color: #13c259;
     border-color: #4CAF50;
+    color:#fff;
+    font-weight: bold;
 }
 
 /* ===== FORMULÁRIOS ===== */
@@ -136,8 +138,16 @@ form.format {
     text-align: center;
 }
 
-#text-free{
-    display: none;
+.textfree{
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+#txt-free{
+    width: 6cm;
+    height: 5cm;
+    padding: 8px;
+
 }
 
 button {
