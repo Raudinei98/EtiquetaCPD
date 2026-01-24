@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="printer.png">
     <title>Gerador de Etiquetas</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,7 +16,19 @@
 <body>
     <div id="app">
         <h1>Gerador de Etiquetas</h1>
-        <h3>Imprima etiquetas para as filias</h3>
+        <h3>Imprima etiquetas </h3>
+        <div class="opt">
+            <form action="" class="format">
+                <label for="etq-env" class="modelOpt">Etiqueta de Envio
+                    <input type="radio" name="opt-form" id="etq-env" checked>
+                    <span class="custom-radio"></span>
+                </label>
+                <label for="etq-txt-free" class="modelOpt">Etiqueta de texto livre
+                    <input type="radio" name="opt-form" id="etq-txt-free">
+                    <span class="custom-radio"></span>
+                </label>
+            </form>
+        </div>
         <div class="wrapperForm">
 
             <form action="">
@@ -31,6 +44,7 @@
                     <option value="graca">Graça</option>
                     <option value="barra">Barra</option>
                     <option value="pituba">Pituba</option>
+                    <option value="paralela">Paralela</option>
                     <option value="praiadoforte">Praia do Forte</option>
                     <option value="EcoStella">EcoStella</option>
                     <option value="armacao">Armação</option>
@@ -41,7 +55,7 @@
                     <option value="manoeldias">Pituba</option>
                     <option value="apipema">Apipema</option>
                     <option value="orlandogomes">Orlando Gomes</option>
-                    <option value="corredorvitoria">Corredor Da Vitória</option>
+                    <option value="corredorvitoria">Cor. da Vitória</option>
                     <option value="parqueshopping">Parque Shopping</option>
                     <option value="orla">Armação Orla</option>
                     <option value="guarajuba">Guarajuba</option>
@@ -51,12 +65,12 @@
                     <option value="amazonas">Amazonas</option>
                     <option value="feiradesantana">Feira de Santana</option>
                     <option value="alphaville">Alphaville</option>
+                    <option value="fabrica">Fábrica Pães</option>
                     <option value="leparc">LeParc</option>
                     <option value="Sauipe">Sauipe</option>
                     <option value="Ibero">Ibero</option>
-                    <option value="Sauipe">Sauipe</option>
-
-
+                    <option value="reserva">Reserva</option>
+                    <option value="obra">Obra</option>
                 </select>
 
                 <label for="setor">Setor/Usuário</label>
@@ -72,6 +86,9 @@
 
             </form>
 
+            <form action="">
+                <textarea name="" id="txt-free"></textarea>
+            </form>
         </div>
         <hr>
         <p>Preview Etiqueta</p>

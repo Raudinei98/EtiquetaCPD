@@ -3,6 +3,10 @@ const filialSelect = document.getElementById('filial');
 const equipamentoInput = document.getElementById('equipamento');
 const setorInput = document.getElementById('setor');
 const dataInput = document.getElementById('data');
+const textArea = document.getElementById('txt-free')
+const etqenvio = document.getElementById('etq-env')
+const etqtext = document.getElementById('etq-txt-free')
+
 
 
 const pFilial = document.getElementById('p-filial');
